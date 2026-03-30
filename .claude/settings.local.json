@@ -1,0 +1,15 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(python -c \"from langgraph.prebuilt import create_react_agent; from langgraph.types import Command; print\\(''LangGraph imports OK''\\)\")",
+      "Bash(ollama list:*)",
+      "Bash(curl -s http://localhost:11434/api/tags)",
+      "Bash(pip show:*)",
+      "Bash(python:*)",
+      "Bash(.venv/Scripts/uv pip:*)",
+      "Bash(.venv/Scripts/python -m pip list)",
+      "Bash(.venv\\\\Scripts\\\\python.exe -c \"import langgraph; print\\(dir\\(langgraph\\)\\)\")",
+      "Bash(uv pip:*)"
+    ]
+  }
+}
